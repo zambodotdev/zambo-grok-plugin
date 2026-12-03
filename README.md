@@ -1,6 +1,6 @@
 # Zambo for Grok Build
 
-The verifiable work layer for AI, as a Grok Build plugin. One keyless remote MCP endpoint, https://zambo.dev/mcp, serving 153 tools (37 on the default surface). Every call returns a verifiable AER-1 receipt (IETF Internet-Draft draft-zambo-aer1-26): open the run page or check it at https://zambo.dev/verify, no account.
+The verifiable work layer for AI, as a Grok Build plugin. One keyless remote MCP endpoint, https://zambo.dev/mcp, serving 153 tools. Every call returns a verifiable AER-1 receipt (IETF Internet-Draft draft-zambo-aer1-26): open the run page or check it at https://zambo.dev/verify, no account.
 
 Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard.
 
