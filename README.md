@@ -1,5 +1,7 @@
 # Zambo for Grok Build
 
+**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+
 The verifiable work layer for AI, as a Grok Build plugin. One remote MCP endpoint, https://zambo.dev/mcp, serving 153 tools. Every call returns a verifiable AER-1 receipt (IETF Internet-Draft draft-zambo-aer1-26): open the run page or check it at https://zambo.dev/verify, no account.
 
 Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard.
