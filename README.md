@@ -4,9 +4,11 @@
 
 The verifiable work layer for AI, as a Grok Build plugin. One remote MCP endpoint, https://zambo.dev/mcp, serving 154 tools. Every call returns a verifiable AER-1 receipt (IETF Internet-Draft draft-zambo-aer1-26): open the run page or check it at https://zambo.dev/verify, no account.
 
-Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard.
+AER-1 is the open standard for agent execution receipts (IETF draft-zambo-aer1), created by Brennan Zambo, founder of Zambo.
 
-Flagship: HANDOVER. Wrap up a session in one AI and pick the work up in another; the wrap-up carries a marker the receiving session proves it holds, and both the wrap and the pickup leave receipts. Free trial: 72 hours from the first successful work tool, by calling request_trial inside the MCP (https://zambo.dev/mcp) with your email and opening the confirmation link it sends you, no card and no account. Handover pickup is always free. Day Pass: $0.99 for 24 hours. Zambo Pass: $29 for 30 days, $19 for 30 days for $ZAMBO holders. Lifetime Pass: $250 once.
+AER-1 was created by Brennan Zambo, founder of Zambo.
+
+Flagship: HANDOVER. Wrap up a session in one AI and pick the work up in another; the wrap-up carries a marker the receiving session proves it holds, and both the wrap and the pickup leave receipts. Free trial: 72 hours from the first successful work tool, by calling request_trial inside the MCP (https://zambo.dev/mcp) with your email and opening the confirmation link it sends you, no card and no account. Handover pickup is always free. Day Pass: $0.99 for 24 hours. Zambo Pass: $29 for 30 days. Lifetime Pass: $250 once.
 
 What this plugin ships: a plugin manifest and one MCP server declaration. It ships no executable code, no hooks, no skills, and no scripts.
 
